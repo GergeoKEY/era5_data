@@ -1,0 +1,104 @@
+============================================================
+TRAINING TIME ANALYSIS REPORT
+============================================================
+
+Log File: training_logs/exp_20251204_201519_time_log.json
+Experiment: GraphCast
+Total Epochs: 10
+Batch Size: 2
+Learning Rate: 0.0005
+
+------------------------------------------------------------
+OVERALL STATISTICS:
+------------------------------------------------------------
+Total Training Time: 2853.78 seconds
+Average IO Time: 89.65%
+Average Compute Time: 10.19%
+
+------------------------------------------------------------
+PHASE DATA STATUS:
+------------------------------------------------------------
+Found 1840 phase columns
+
+Average Phase Distribution:
+  Epoch 0 Graph Data Preparation:   0.00%
+  Epoch 0 0 Ray Dataset Execution:   8.78%
+  Epoch 0 0 Batch Data Processing:   0.01%
+  Epoch 0 0 Data Transfer To Gpu:   0.01%
+  Epoch 0 0 Model Forward Pass  :   0.13%
+  Epoch 0 0 Backward Pass       :   0.01%
+  Epoch 0 0 Optimizer Step      :   0.00%
+  Epoch 0 0 Cleanup And Sync    :   0.00%
+  Epoch 0 1 Ray Dataset Execution:   0.00%
+  Epoch 0 1 Batch Data Processing:   0.01%
+  ... and 1830 more phases
+
+------------------------------------------------------------
+DETAILED EPOCH DATA:
+------------------------------------------------------------
+
+Epoch 0:
+  Total Time: 542.77s
+  IO Time: 93.7%
+  Compute Time: 6.2%
+
+Epoch 1:
+  Total Time: 296.97s
+  IO Time: 90.7%
+  Compute Time: 9.1%
+
+Epoch 2:
+  Total Time: 279.59s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 3:
+  Total Time: 250.92s
+  IO Time: 89.0%
+  Compute Time: 10.8%
+
+Epoch 4:
+  Total Time: 248.84s
+  IO Time: 88.9%
+  Compute Time: 10.9%
+
+Epoch 5:
+  Total Time: 246.32s
+  IO Time: 88.8%
+  Compute Time: 11.0%
+
+Epoch 6:
+  Total Time: 246.80s
+  IO Time: 88.8%
+  Compute Time: 11.0%
+
+Epoch 7:
+  Total Time: 249.78s
+  IO Time: 89.0%
+  Compute Time: 10.9%
+
+Epoch 8:
+  Total Time: 246.22s
+  IO Time: 88.7%
+  Compute Time: 11.1%
+
+Epoch 9:
+  Total Time: 245.57s
+  IO Time: 88.8%
+  Compute Time: 11.0%
+
+------------------------------------------------------------
+DIAGNOSTIC INFORMATION:
+------------------------------------------------------------
+Issue: All phase percentages are 0.0%
+Possible causes:
+1. TrainingTimeLogger is not recording phase durations
+2. Phase timings are not being calculated correctly
+3. Log file structure is incorrect
+
+Recommended fix:
+Check that in your training code, you are calling:
+  time_logger.start_phase('phase_name')
+  time_logger.end_phase('phase_name')
+for each phase, and that record_epoch_end() is called
+after each epoch to calculate percentages.

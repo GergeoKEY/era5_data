@@ -1,0 +1,554 @@
+============================================================
+TRAINING TIME ANALYSIS REPORT
+============================================================
+
+Log File: training_logs/exp_20251205_113637_time_log.json
+Experiment: GraphCast
+Total Epochs: 100
+Batch Size: 2
+Learning Rate: 0.0005
+
+------------------------------------------------------------
+OVERALL STATISTICS:
+------------------------------------------------------------
+Total Training Time: 31642.65 seconds
+Average IO Time: 89.58%
+Average Compute Time: 10.27%
+
+------------------------------------------------------------
+PHASE DATA STATUS:
+------------------------------------------------------------
+Found 21200 phase columns
+
+Average Phase Distribution:
+  Epoch 0 Graph Data Preparation:   0.00%
+  Epoch 0 0 Ray Dataset Execution:   0.85%
+  Epoch 0 0 Batch Data Processing:   0.00%
+  Epoch 0 0 Data Transfer To Gpu:   0.00%
+  Epoch 0 0 Model Forward Pass  :   0.00%
+  Epoch 0 0 Backward Pass       :   0.00%
+  Epoch 0 0 Optimizer Step      :   0.00%
+  Epoch 0 0 Cleanup And Sync    :   0.00%
+  Epoch 0 1 Ray Dataset Execution:   0.00%
+  Epoch 0 1 Batch Data Processing:   0.00%
+  ... and 21190 more phases
+
+------------------------------------------------------------
+DETAILED EPOCH DATA:
+------------------------------------------------------------
+
+Epoch 0:
+  Total Time: 458.32s
+  IO Time: 92.8%
+  Compute Time: 7.1%
+
+Epoch 1:
+  Total Time: 344.70s
+  IO Time: 89.2%
+  Compute Time: 10.7%
+
+Epoch 2:
+  Total Time: 315.44s
+  IO Time: 89.7%
+  Compute Time: 10.2%
+
+Epoch 3:
+  Total Time: 303.43s
+  IO Time: 89.3%
+  Compute Time: 10.5%
+
+Epoch 4:
+  Total Time: 293.85s
+  IO Time: 89.0%
+  Compute Time: 10.8%
+
+Epoch 5:
+  Total Time: 292.12s
+  IO Time: 88.9%
+  Compute Time: 10.9%
+
+Epoch 6:
+  Total Time: 289.60s
+  IO Time: 88.8%
+  Compute Time: 11.0%
+
+Epoch 7:
+  Total Time: 289.33s
+  IO Time: 88.8%
+  Compute Time: 11.0%
+
+Epoch 8:
+  Total Time: 290.15s
+  IO Time: 88.9%
+  Compute Time: 11.0%
+
+Epoch 9:
+  Total Time: 291.33s
+  IO Time: 88.9%
+  Compute Time: 11.0%
+
+Epoch 10:
+  Total Time: 289.80s
+  IO Time: 88.9%
+  Compute Time: 11.0%
+
+Epoch 11:
+  Total Time: 285.73s
+  IO Time: 88.7%
+  Compute Time: 11.2%
+
+Epoch 12:
+  Total Time: 285.61s
+  IO Time: 88.7%
+  Compute Time: 11.2%
+
+Epoch 13:
+  Total Time: 284.11s
+  IO Time: 88.6%
+  Compute Time: 11.2%
+
+Epoch 14:
+  Total Time: 290.16s
+  IO Time: 87.8%
+  Compute Time: 12.0%
+
+Epoch 15:
+  Total Time: 284.44s
+  IO Time: 88.6%
+  Compute Time: 11.2%
+
+Epoch 16:
+  Total Time: 284.74s
+  IO Time: 88.6%
+  Compute Time: 11.2%
+
+Epoch 17:
+  Total Time: 291.27s
+  IO Time: 88.8%
+  Compute Time: 11.0%
+
+Epoch 18:
+  Total Time: 343.16s
+  IO Time: 90.6%
+  Compute Time: 9.3%
+
+Epoch 19:
+  Total Time: 287.17s
+  IO Time: 88.8%
+  Compute Time: 11.1%
+
+Epoch 20:
+  Total Time: 283.77s
+  IO Time: 88.7%
+  Compute Time: 11.2%
+
+Epoch 21:
+  Total Time: 322.53s
+  IO Time: 90.0%
+  Compute Time: 9.9%
+
+Epoch 22:
+  Total Time: 324.97s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 23:
+  Total Time: 322.80s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 24:
+  Total Time: 320.28s
+  IO Time: 89.9%
+  Compute Time: 10.0%
+
+Epoch 25:
+  Total Time: 324.96s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 26:
+  Total Time: 326.54s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 27:
+  Total Time: 307.65s
+  IO Time: 89.5%
+  Compute Time: 10.4%
+
+Epoch 28:
+  Total Time: 323.05s
+  IO Time: 90.0%
+  Compute Time: 9.9%
+
+Epoch 29:
+  Total Time: 314.01s
+  IO Time: 89.7%
+  Compute Time: 10.1%
+
+Epoch 30:
+  Total Time: 326.67s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 31:
+  Total Time: 326.50s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 32:
+  Total Time: 324.66s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 33:
+  Total Time: 325.00s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 34:
+  Total Time: 315.70s
+  IO Time: 89.7%
+  Compute Time: 10.1%
+
+Epoch 35:
+  Total Time: 304.24s
+  IO Time: 89.4%
+  Compute Time: 10.4%
+
+Epoch 36:
+  Total Time: 323.48s
+  IO Time: 90.0%
+  Compute Time: 9.9%
+
+Epoch 37:
+  Total Time: 327.74s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 38:
+  Total Time: 322.92s
+  IO Time: 90.0%
+  Compute Time: 9.9%
+
+Epoch 39:
+  Total Time: 284.96s
+  IO Time: 88.7%
+  Compute Time: 11.2%
+
+Epoch 40:
+  Total Time: 324.57s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 41:
+  Total Time: 321.05s
+  IO Time: 89.9%
+  Compute Time: 9.9%
+
+Epoch 42:
+  Total Time: 323.01s
+  IO Time: 90.0%
+  Compute Time: 9.9%
+
+Epoch 43:
+  Total Time: 306.61s
+  IO Time: 89.4%
+  Compute Time: 10.4%
+
+Epoch 44:
+  Total Time: 325.48s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 45:
+  Total Time: 327.40s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 46:
+  Total Time: 323.57s
+  IO Time: 90.0%
+  Compute Time: 9.9%
+
+Epoch 47:
+  Total Time: 283.26s
+  IO Time: 88.7%
+  Compute Time: 11.2%
+
+Epoch 48:
+  Total Time: 324.83s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 49:
+  Total Time: 326.21s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 50:
+  Total Time: 340.36s
+  IO Time: 90.5%
+  Compute Time: 9.4%
+
+Epoch 51:
+  Total Time: 306.13s
+  IO Time: 89.3%
+  Compute Time: 10.5%
+
+Epoch 52:
+  Total Time: 329.66s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 53:
+  Total Time: 329.39s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 54:
+  Total Time: 336.64s
+  IO Time: 88.5%
+  Compute Time: 11.3%
+
+Epoch 55:
+  Total Time: 308.26s
+  IO Time: 89.5%
+  Compute Time: 10.3%
+
+Epoch 56:
+  Total Time: 329.11s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 57:
+  Total Time: 329.89s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 58:
+  Total Time: 312.46s
+  IO Time: 87.8%
+  Compute Time: 12.1%
+
+Epoch 59:
+  Total Time: 283.66s
+  IO Time: 88.6%
+  Compute Time: 11.2%
+
+Epoch 60:
+  Total Time: 328.54s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 61:
+  Total Time: 327.37s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 62:
+  Total Time: 312.50s
+  IO Time: 87.8%
+  Compute Time: 12.1%
+
+Epoch 63:
+  Total Time: 305.27s
+  IO Time: 89.4%
+  Compute Time: 10.4%
+
+Epoch 64:
+  Total Time: 325.01s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 65:
+  Total Time: 325.55s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 66:
+  Total Time: 340.61s
+  IO Time: 88.7%
+  Compute Time: 11.2%
+
+Epoch 67:
+  Total Time: 286.31s
+  IO Time: 88.7%
+  Compute Time: 11.2%
+
+Epoch 68:
+  Total Time: 329.23s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 69:
+  Total Time: 329.57s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 70:
+  Total Time: 330.94s
+  IO Time: 89.4%
+  Compute Time: 10.5%
+
+Epoch 71:
+  Total Time: 283.43s
+  IO Time: 88.6%
+  Compute Time: 11.2%
+
+Epoch 72:
+  Total Time: 325.90s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 73:
+  Total Time: 305.70s
+  IO Time: 89.4%
+  Compute Time: 10.4%
+
+Epoch 74:
+  Total Time: 289.72s
+  IO Time: 87.0%
+  Compute Time: 12.8%
+
+Epoch 75:
+  Total Time: 283.32s
+  IO Time: 88.6%
+  Compute Time: 11.3%
+
+Epoch 76:
+  Total Time: 328.73s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 77:
+  Total Time: 327.81s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 78:
+  Total Time: 335.81s
+  IO Time: 88.5%
+  Compute Time: 11.3%
+
+Epoch 79:
+  Total Time: 302.34s
+  IO Time: 89.3%
+  Compute Time: 10.5%
+
+Epoch 80:
+  Total Time: 284.78s
+  IO Time: 88.7%
+  Compute Time: 11.2%
+
+Epoch 81:
+  Total Time: 324.83s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 82:
+  Total Time: 325.01s
+  IO Time: 90.0%
+  Compute Time: 9.8%
+
+Epoch 83:
+  Total Time: 325.01s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 84:
+  Total Time: 328.19s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 85:
+  Total Time: 329.79s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 86:
+  Total Time: 328.60s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 87:
+  Total Time: 325.30s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 88:
+  Total Time: 316.40s
+  IO Time: 89.8%
+  Compute Time: 10.1%
+
+Epoch 89:
+  Total Time: 327.40s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 90:
+  Total Time: 326.90s
+  IO Time: 90.1%
+  Compute Time: 9.8%
+
+Epoch 91:
+  Total Time: 324.43s
+  IO Time: 90.0%
+  Compute Time: 9.9%
+
+Epoch 92:
+  Total Time: 329.10s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 93:
+  Total Time: 330.09s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 94:
+  Total Time: 327.75s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 95:
+  Total Time: 328.34s
+  IO Time: 90.2%
+  Compute Time: 9.7%
+
+Epoch 96:
+  Total Time: 326.88s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+Epoch 97:
+  Total Time: 311.14s
+  IO Time: 89.6%
+  Compute Time: 10.3%
+
+Epoch 98:
+  Total Time: 331.75s
+  IO Time: 90.3%
+  Compute Time: 9.6%
+
+Epoch 99:
+  Total Time: 328.83s
+  IO Time: 90.1%
+  Compute Time: 9.7%
+
+------------------------------------------------------------
+DIAGNOSTIC INFORMATION:
+------------------------------------------------------------
+Issue: All phase percentages are 0.0%
+Possible causes:
+1. TrainingTimeLogger is not recording phase durations
+2. Phase timings are not being calculated correctly
+3. Log file structure is incorrect
+
+Recommended fix:
+Check that in your training code, you are calling:
+  time_logger.start_phase('phase_name')
+  time_logger.end_phase('phase_name')
+for each phase, and that record_epoch_end() is called
+after each epoch to calculate percentages.

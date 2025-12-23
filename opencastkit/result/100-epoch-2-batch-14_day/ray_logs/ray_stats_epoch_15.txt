@@ -1,0 +1,50 @@
+Operator 0 FromItems: 1 tasks executed, 1 blocks produced in 0.01s
+* Remote wall time: 5.48ms min, 5.48ms max, 5.48ms mean, 5.48ms total
+* Remote cpu time: 9.8ms min, 9.8ms max, 9.8ms mean, 9.8ms total
+* UDF time: 0us min, 0us max, 0.0us mean, 0us total
+* Peak heap memory usage (MiB): 0.0 min, 0.0 max, 0 mean
+* Output num rows per block: 1 min, 1 max, 1 mean, 1 total
+* Output size bytes per block: 8 min, 8 max, 8 mean, 8 total
+* Output rows per task: 1 min, 1 max, 1 mean, 1 tasks used
+* Tasks per node: 1 min, 1 max, 1 mean; 1 nodes used
+* Operator throughput:
+	* Total input num rows: 0 rows
+	* Total output num rows: 1 rows
+	* Ray Data throughput: 182.6375743844493 rows/s
+	* Estimated single node throughput: 182.6375743844493 rows/s
+
+Operator 1 Map(fetch_and_prepare_data_remote)->MapBatches(ERA5RayDataset._preprocess_graphcast_batch)->RandomShuffle: executed in 215.91s
+
+	Suboperator 0 Map(fetch_and_prepare_data_remote)->MapBatches(ERA5RayDataset._preprocess_graphcast_batch)->RandomShuffleMap: 1 tasks executed, 1 blocks produced
+	* Remote wall time: 136.6s min, 136.6s max, 136.6s mean, 136.6s total
+	* Remote cpu time: 137.09s min, 137.09s max, 137.09s mean, 137.09s total
+	* UDF time: 0us min, 0us max, 0.0us mean, 0us total
+	* Peak heap memory usage (MiB): 0.0 min, 0.0 max, 0 mean
+	* Output num rows per block: 60 min, 60 max, 60 mean, 60 total
+	* Output size bytes per block: 16445722576 min, 16445722576 max, 16445722576 mean, 16445722576 total
+	* Output rows per task: 60 min, 60 max, 60 mean, 1 tasks used
+	* Tasks per node: 1 min, 1 max, 1 mean; 1 nodes used
+	* Operator throughput:
+		* Total input num rows: 1 rows
+		* Total output num rows: 60 rows
+		* Ray Data throughput: 0.4392254485242884 rows/s
+		* Estimated single node throughput: 0.4392254485242884 rows/s
+
+	Suboperator 1 RandomShuffleReduce: 1 tasks executed, 1 blocks produced
+	* Remote wall time: 75.31s min, 75.31s max, 75.31s mean, 75.31s total
+	* Remote cpu time: 75.71s min, 75.71s max, 75.71s mean, 75.71s total
+	* UDF time: 0us min, 0us max, 0.0us mean, 0us total
+	* Peak heap memory usage (MiB): 0.0 min, 0.0 max, 0 mean
+	* Output num rows per block: 60 min, 60 max, 60 mean, 60 total
+	* Output size bytes per block: 16445722576 min, 16445722576 max, 16445722576 mean, 16445722576 total
+	* Output rows per task: 60 min, 60 max, 60 mean, 1 tasks used
+	* Tasks per node: 1 min, 1 max, 1 mean; 1 nodes used
+	* Operator throughput:
+		* Total input num rows: 60 rows
+		* Total output num rows: 60 rows
+		* Ray Data throughput: 0.7967352472663443 rows/s
+		* Estimated single node throughput: 0.7967352472663443 rows/s
+
+Dataset throughput:
+	* Ray Data throughput: 0.28036074920585763 rows/s
+	* Estimated single node throughput: 0.2831371560013989 rows/s
